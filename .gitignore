@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Logs & debug
+*.log
+npm-debug.log*
+
+# Environment (secrets)
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.local
+
+# Vite
+.vite/
